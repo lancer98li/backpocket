@@ -1,4 +1,4 @@
 interface:
   display_name: "Backpocket"
-  short_description: "Pressure-test sourced finance claims before meetings"
-  default_prompt: "Use $backpocket to pressure-test this board update. Cite exact source locations, run the meeting-defense drill one question at a time, and separate Defensible, Caveated, and Unsupported claims."
+  short_description: "Pressure-test finance numbers and claims before meetings"
+  default_prompt: "Use $backpocket to pressure-test this board update. Cite exact source locations and claim text, run the number-and-claim defense drill one question at a time, use table-card pressure questions, write in a calm investor voice, use safe Markdown, render final summaries in chat by default, and separate Defensible, Caveated, and Unsupported claims."
